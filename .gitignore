@@ -1,0 +1,36 @@
+# Terraform state & local cache
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.*
+.terraform.lock.hcl
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Local variables (do not commit)
+terraform.tfvars
+*.auto.tfvars
+*.auto.tfvars.json
+
+# Secrets / keys (do not commit)
+pull-secret.json
+pull-secret.txt
+*.pem
+*.key
+*.pfx
+*.crt
+*.cer
+*.pub
+*.json
+
+# IDE / OS
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
